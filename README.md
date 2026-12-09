@@ -103,8 +103,6 @@ Cuando se sustituyen los umbrales nacionales ponderados (`287.49` y `0.70`) por 
 | **Sinaloa** | 360.56 | 54.94 | 23 | 0.76 | No cumple (`0.76 >= 0.70`) | **Cumple (cambio)** |
 | **Tabasco** | 359.28 | 28.51 | 15 | 0.62 | Cumple | Cumple |
 
-> **Nota sobre Baja California:** Baja California (`0.69` unidades/100k redondeado; `0.6898` exacto) cumple el criterio por un margen muy estrecho frente al valor nacional ponderado (`0.70` redondeado; `0.6983` exacto), ubicándose apenas `0.0085` unidades por cada 100 mil habitantes por debajo del umbral.
-
 ---
 
 ## Limitaciones
