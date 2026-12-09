@@ -1,0 +1,21 @@
+indicador,valor_redondeado,valor_exacto,unidad,detalle
+n_entidades,32,32,entidades,Cobertura geográfica
+poblacion_total_2020,126014024,126014024,habitantes,INEGI Censo 2020
+total_victimas_2025,362281,362281,víctimas,SESNSP IDVFC 2025
+total_homicidios_dolosos_2025,23374,23374,víctimas,SESNSP IDVFC 2025 (Homicidio doloso)
+total_unidades_gn_2025,880,880,unidades,INEGI CNSPF 2026 (cierre 2025)
+tasa_victimas_nacional_ponderada,287.49,287.492605,por 100k hab,Umbral principal (total víctimas / población total * 100k)
+tasa_homicidios_nacional_ponderada,18.55,18.548729,por 100k hab,Total homicidios dolosos / población total * 100k
+unidades_gn_nacional_ponderada,0.70,0.698335,por 100k hab,Umbral principal (total unidades / población total * 100k)
+tasa_victimas_promedio_simple,282.82,282.820440,por 100k hab,Sensibilidad (promedio simple de 32 tasas estatales; valor original del README)
+tasa_homicidios_promedio_simple,21.31,21.309862,por 100k hab,Promedio simple de 32 tasas estatales
+unidades_gn_promedio_simple,0.89,0.892360,por 100k hab,Sensibilidad (promedio simple de 32 densidades estatales; valor original del README)
+entidades_criterio_nacional_n,8,8,entidades,Guanajuato; México; Baja California; Querétaro; Hidalgo; Morelos; Aguascalientes; Tabasco
+entidades_criterio_simple_n,10,10,entidades,Guanajuato; México; Baja California; Querétaro; Chihuahua; Hidalgo; Morelos; Aguascalientes; Sinaloa; Tabasco
+entidades_cambio_sensibilidad_n,2,2,entidades,Chihuahua; Sinaloa
+spearman_victimas_vs_unidades_rho,-0.1393,-0.139296,coeficiente rho,tasa_victimas_100k vs unidades_gn_100k
+spearman_victimas_vs_unidades_p,0.4470,0.447048,valor p,tasa_victimas_100k vs unidades_gn_100k
+spearman_victimas_vs_unidades_n,32,32,entidades,Tamaño muestral
+spearman_homicidios_vs_unidades_rho,0.1910,0.190982,coeficiente rho,tasa_homicidios_100k vs unidades_gn_100k
+spearman_homicidios_vs_unidades_p,0.2951,0.295075,valor p,tasa_homicidios_100k vs unidades_gn_100k
+spearman_homicidios_vs_unidades_n,32,32,entidades,Tamaño muestral

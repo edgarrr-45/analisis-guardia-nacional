@@ -1,0 +1,22 @@
+# Entornos virtuales y archivos temporales de Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+
+# Datos crudos (descargar desde las fuentes indicadas en README.md)
+data/raw/
+
+# Base SQLite regenerable desde scripts/limpieza_y_cruce.py
+data/clean/*.db
+*.sqlite
+*.sqlite3
+
+# Archivos temporales y del sistema
+.ipynb_checkpoints/
+.DS_Store
+Thumbs.db
+*.tmp
+*.bak
