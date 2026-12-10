@@ -128,6 +128,18 @@ Como ampliaciones estrictamente analíticas (sin implicar recomendaciones operat
 
 ---
 
+## Tablero interactivo
+
+El repositorio incluye un tablero interactivo en Streamlit (`app.py`) construido únicamente con los archivos procesados (`data/clean/despliegue_vs_incidencia_2025.csv` y `results/resumen_resultados.csv`):
+
+```bash
+streamlit run app.py
+```
+
+- **Enlace público (Streamlit Community Cloud):** [pendiente de publicar]
+
+---
+
 ## Cómo reproducir
 
 1. **Descargar los datos crudos** desde los enlaces indicados en la sección **Fuentes de datos** y colocarlos en `data/raw/` (carpeta excluida del repositorio en `.gitignore`) con estos nombres exactos:
