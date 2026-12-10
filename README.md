@@ -2,6 +2,10 @@
 
 Ejercicio descriptivo y exploratorio con datos públicos para examinar la relación entre la infraestructura territorial de la **Guardia Nacional (GN)** y las víctimas registradas del fuero común por entidad federativa en México durante **2025**. Este trabajo no evalúa desempeño operativo ni formula recomendaciones de asignación de recursos.
 
+**Tablero interactivo:** [gn-incidencia-2025.streamlit.app](https://gn-incidencia-2025.streamlit.app/)
+
+[![Abrir en Streamlit](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://gn-incidencia-2025.streamlit.app/)
+
 ---
 
 ## Resumen
@@ -9,6 +13,8 @@ Ejercicio descriptivo y exploratorio con datos públicos para examinar la relaci
 Se cruzaron las cifras estatales de **2025** de víctimas registradas del fuero común (**362,281** víctimas totales, incluidos **23,374** homicidios dolosos) con las unidades de infraestructura de la Guardia Nacional en funcionamiento al cierre de **2025** (**880** unidades) y la población estatal del Censo **2020** (**126,014,024** habitantes) en las **32** entidades federativas (`n = 32`).
 
 Tomando como referencia principal los **valores nacionales ponderados** por población (**287.49** víctimas por cada 100 mil habitantes y **0.70** unidades de la GN por cada 100 mil habitantes), **8 entidades** registraron simultáneamente una tasa de víctimas superior al valor nacional y una densidad de unidades inferior al valor nacional (en el análisis de sensibilidad con promedios simples estatales —**282.82** y **0.89** por 100 mil— resultan **10 entidades**, al incorporarse Chihuahua y Sinaloa). La correlación de rangos de Spearman entre densidad de unidades y tasa de víctimas fue débil y no significativa (`rho = -0.1393`, `p = 0.4470`, `n = 32`).
+
+Los resultados se pueden explorar en el [tablero interactivo](https://gn-incidencia-2025.streamlit.app/), que permite cambiar el criterio del umbral y filtrar por grupo o entidad.
 
 *(Todos los valores agregados provienen de [`results/resumen_resultados.csv`](results/resumen_resultados.csv)).*
 
@@ -105,6 +111,34 @@ Cuando se sustituyen los umbrales nacionales ponderados (`287.49` y `0.70`) por 
 
 ---
 
+## Tablero interactivo
+
+El proyecto incluye un tablero en Streamlit publicado en [gn-incidencia-2025.streamlit.app](https://gn-incidencia-2025.streamlit.app/). Permite:
+
+- Cambiar el criterio del umbral entre el valor nacional ponderado (criterio principal) y el promedio simple de los 32 estados (análisis de sensibilidad).
+- Filtrar las entidades por grupo (A a D) o buscarlas por nombre.
+- Ver la gráfica de dispersión con tooltip por entidad, y descargar la tabla en CSV.
+
+Usa los mismos datos de `data/clean/despliegue_vs_incidencia_2025.csv` y `results/resumen_resultados.csv`, por lo que sus cifras coinciden con las de este README.
+
+> La aplicación está alojada en el plan gratuito de Streamlit Community Cloud. Si lleva días sin visitas, puede mostrar un botón para reactivarla y tardar unos segundos en cargar.
+
+**Ejecutarlo localmente** (después de seguir los pasos de "Cómo reproducir"):
+
+```bash
+.venv/bin/pip install -r requirements.txt
+.venv/bin/streamlit run app.py
+```
+
+En Windows (PowerShell):
+
+```powershell
+.\.venv\Scripts\pip install -r requirements.txt
+.\.venv\Scripts\streamlit run app.py
+```
+
+---
+
 ## Limitaciones
 
 - **Infraestructura no equivale a personal ni capacidad operativa:** Contabilizar inmuebles (cuarteles, compañías, estaciones, entre otros) no mide el número de elementos desplegados, el equipamiento ni la cobertura territorial real; además, el dato de personal desplegado por entidad en el CNSPF 2026 aparece reservado (`NP`).
@@ -125,18 +159,6 @@ Como ampliaciones estrictamente analíticas (sin implicar recomendaciones operat
 2. Analizar por separado delitos de alto impacto con menor subregistro (como el **homicidio doloso**) frente al resto de los delitos del fuero común.
 3. Integrar los datos de **personal desplegado por entidad** en caso de que el INEGI o la institución publiquen versiones desagregadas en ediciones futuras.
 4. Construir una **serie multianual** (comparando ediciones anteriores y posteriores del CNSPF y del SESNSP) para observar cambios temporales en infraestructura e incidencia.
-
----
-
-## Tablero interactivo
-
-El repositorio incluye un tablero interactivo en Streamlit (`app.py`) construido únicamente con los archivos procesados (`data/clean/despliegue_vs_incidencia_2025.csv` y `results/resumen_resultados.csv`):
-
-```bash
-streamlit run app.py
-```
-
-- **Enlace público (Streamlit Community Cloud):** [pendiente de publicar]
 
 ---
 
