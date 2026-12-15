@@ -13,5 +13,5 @@ jobs:
       - name: Ping a las apps de Streamlit
         run: |
           curl -s -o /dev/null -w "%{http_code}\n" https://gn-incidencia-2025.streamlit.app/
-          # Agrega aquí abajo la URL de tu app de ajedrez:
-          # curl -s -o /dev/null -w "%{http_code}\n" https://ajedrez-en-datos.streamlit.app/
+          
+          curl -s -o /dev/null -w "%{http_code}\n" https://ajedrez-en-datos.streamlit.app/
